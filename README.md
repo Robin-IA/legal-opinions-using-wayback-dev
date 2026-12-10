@@ -8,6 +8,19 @@ timeline.
 Data comes from [CourtListener](https://www.courtlistener.com/): its case-law
 opinions and its RECAP archive of federal court filings.
 
+Co-developed as a collaborative experiment as part of the Internet Archive's
+AI Hackathon in October 2026.
+
+**This is the development repository.** The harvesting and build scripts
+(`build/`), the raw research data (`data/sources/`), and the data's full
+provenance and known gaps live here. The published website — the two pages,
+their scripts and stylesheet, the one image, and the built `data/` files,
+with nothing else — lives in
+[`Robin-IA/legal-opinions-using-wayback`](https://github.com/Robin-IA/legal-opinions-using-wayback)
+and its mirror,
+[`internetarchivecanada/legal-opinions-using-wayback`](https://github.com/internetarchivecanada/legal-opinions-using-wayback)
+(whose GitHub Pages serves the live site).
+
 ## What is counted
 
 `build/harvest.py` includes an opinion when CourtListener's full-text search
